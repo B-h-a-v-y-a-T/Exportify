@@ -1,0 +1,21 @@
+{
+  "EXP_TEST_001": {
+    "exporter_id": "EXP_TEST_001",
+    "company_name": "Test Automotive Exports Ltd",
+    "industry": "Automotive",
+    "country": "India",
+    "export_capacity_tons": 120.0,
+    "certifications": [
+      "ISO9001",
+      "ISO14001",
+      "IATF16949"
+    ],
+    "preferred_trade_regions": [
+      "Canada",
+      "USA",
+      "Germany",
+      "Mexico"
+    ],
+    "risk_tolerance_level": "low"
+  }
+}
